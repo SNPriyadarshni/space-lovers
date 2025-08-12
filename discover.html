@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Discover | Space Wonders</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="starfield" aria-hidden="true"></canvas>
+
+  <header class="navbar">
+    <div class="brand">🌌 Space Wonders</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="discover.html" class="active">Discover</a>
+    </nav>
+  </header>
+
+  <main class="discover">
+    <h2>Explore the Universe</h2>
+    <p class="lead">Swipe through a few planets and their quick facts.</p>
+
+    <section class="cards" id="planetCards">
+      <!-- Planet cards (keeps layout simple, animated on reveal) -->
+      <article class="card">
+        <div class="planet mercury"></div>
+        <h3>Mercury</h3>
+        <p>Smallest, closest to the Sun. Surface is cratered and extreme.</p>
+      </article>
+
+      <article class="card">
+        <div class="planet mars"></div>
+        <h3>Mars</h3>
+        <p>The red planet — home to the tallest volcano in the solar system (Olympus Mons).</p>
+      </article>
+
+      <article class="card">
+        <div class="planet jupiter"></div>
+        <h3>Jupiter</h3>
+        <p>Gas giant with persistent storms — the Great Red Spot is a centuries-old storm.</p>
+      </article>
+
+      <article class="card">
+        <div class="planet saturn"></div>
+        <h3>Saturn</h3>
+        <p>Renowned for its rings — made of ice and rock particles orbiting the planet.</p>
+      </article>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
